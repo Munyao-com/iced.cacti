@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iced Cacti — art, fun and stories from Zikki and Remy</title>
+<meta name="description" content="Iced Cacti is the fun side of the Munyao family. Zikki and his son Remy (RZMY) make videos about art and the stories behind it.">
+<link rel="canonical" href="https://icedcacti.com/">
+<meta name="theme-color" content="#817FBC">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Iced Cacti">
+<meta property="og:title" content="Iced Cacti — art, fun and stories from Zikki and Remy">
+<meta property="og:description" content="Watch the videos, see the art, and ask about merch or a painting.">
+<meta property="og:url" content="https://icedcacti.com/">
+<meta property="og:image" content="https://icedcacti.com/assets/share-card-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/brand/iced-cacti-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="family/family.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top__inner">
+    <a class="top__home" href="./" aria-label="Iced Cacti home"><img src="assets/brand/iced-cacti-logo.svg" alt="Iced Cacti" width="240" height="166"></a>
+    <nav aria-label="Page sections">
+      <ul class="top__links">
+        <li><a href="#watch">Watch</a></li>
+        <li><a href="#art">Art and photos</a></li>
+        <li><a href="#ask">Ask us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="watch">
+    <div class="wrap">
+      <p class="eyebrow">A show about art, made by a dad and his son</p>
+      <h1>Watch, laugh, and find the story in the art.</h1>
+      <p class="lede">Zikki and Remy (RZMY) make short videos about paintings and the ideas inside them. Pick a video and press play.</p>
+      <div class="player" id="player"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>All the videos</h2>
+      <div class="episodes" id="episodes"></div>
+      <noscript><p>See every video on the <a href="https://www.youtube.com/@icedcacti">Iced Cacti YouTube channel</a>.</p></noscript>
+      <p class="more"><a class="btn btn--ghost" href="https://www.youtube.com/@icedcacti">More on YouTube</a></p>
+    </div>
+  </section>
+
+  <section class="section section--soft" id="art">
+    <div class="wrap">
+      <h2>Art and photos</h2>
+      <p class="lede">The paintings come from Zikki's studio. See all of them on <a href="https://undiscoveredartist.com">Undiscovered Artist</a>.</p>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <section class="section" id="ask">
+    <div class="wrap ask">
+      <div>
+        <h2>Want something?</h2>
+        <p class="lede">Ask about merch, a painting, or anything else. Tell us what you would like and we will write back. No cart, no prices here.</p>
+      </div>
+      <form class="form" action="https://formsubmit.co/zikki@munyao.com" data-ajax="https://formsubmit.co/ajax/zikki@munyao.com" method="POST" data-ic-form>
+        <input type="hidden" name="_subject" value="Iced Cacti request">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <fieldset>
+          <legend>What is it about?</legend>
+          <label class="choice"><input type="radio" name="about" value="Merch" checked> Merch</label>
+          <label class="choice"><input type="radio" name="about" value="Painting"> A painting</label>
+          <label class="choice"><input type="radio" name="about" value="Other"> Something else</label>
+        </fieldset>
+        <label>Your message<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Send</button>
+        <p class="form__status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <img src="assets/brand/iced-cacti-mark.svg" alt="" width="48" height="53">
+    <p>Iced Cacti is the fun side of the Munyao family, made by Zikki and Remy.</p>
+    <nav class="social" aria-label="Iced Cacti on social media">
+      <a href="https://www.youtube.com/@icedcacti">YouTube</a>
+      <a href="https://www.instagram.com/icedcacti.ig">Instagram</a>
+      <a href="https://www.tiktok.com/@icedcacti.us">TikTok</a>
+    </nav>
+    <p class="foot__links"><a href="https://undiscoveredartist.com">Undiscovered Artist</a> · <a href="https://munyao.co">Munyao Co.</a> · <a href="mailto:zikki@munyao.com">zikki@munyao.com</a></p>
+    <p class="foot__legal">© 2026 Iced Cacti. A Munyao family site.</p>
+  </div>
+</footer>
+
+<nav class="mf-family" aria-label="The Munyao family">
+  <div class="mf-family__inner">
+    <a class="mf-family__home" href="https://munyao.co"><img src="family/eye-linen.svg" alt="" width="34" height="25">A Munyao family site</a>
+    <ul class="mf-family__list">
+      <li><a href="https://munyao.co"><small>Home</small>Munyao</a></li>
+      <li><a href="https://undiscoveredartist.com"><small>The art</small>Undiscovered Artist</a></li>
+      <li><a href="https://icedcacti.com" aria-current="page"><small>The fun</small>Iced Cacti</a></li>
+      <li><a href="https://results.city"><small>The growth</small>Results City</a></li>
+    </ul>
+    <p class="mf-family__mail">Write to Zikki: <a href="mailto:zikki@munyao.com">zikki@munyao.com</a></p>
+  </div>
+</nav>
+
+<script src="js/site.js"></script>
+</body>
+</html>

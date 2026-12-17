@@ -1,0 +1,9 @@
+{
+  "_how_to_add": "To add a piece, put the picture in assets/media and copy one entry below. kind is art or photo.",
+  "items": [
+    { "kind": "art", "title": "The G.O.A.T.", "src": "assets/media/the-goat.jpg", "link": "https://undiscoveredartist.com/artwork/the-goat" },
+    { "kind": "art", "title": "The Trillion Dollar Elephant", "src": "assets/media/the-trillion-dollar-elephant.jpg", "link": "https://undiscoveredartist.com/artwork/the-trillion-dollar-elephant" },
+    { "kind": "art", "title": "Empowered", "src": "assets/media/empowered.jpg", "link": "https://undiscoveredartist.com/artwork/empowered" },
+    { "kind": "photo", "title": "The hidden selfie, filming The Trillion Dollar Elephant (Oct 2024)", "src": "assets/media/hidden-moment-800.jpg" }
+  ]
+}

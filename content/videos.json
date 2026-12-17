@@ -1,0 +1,36 @@
+{
+  "_how_to_add": "To add a video, copy one entry below, put the YouTube id (the part after watch?v=) in youtubeId, and write the three short lines. The newest video goes first. Lines marked NEEDED are waiting on Zikki.",
+  "videos": [
+    {
+      "youtubeId": "NP9KpgtKK6c",
+      "title": "The G.O.A.T.",
+      "about": "Remy talks about what makes someone the greatest of all time. Even legends like Michael Jordan and LeBron James got there by staying true to their own path.",
+      "art": "It ties to the painting The G.O.A.T.: you become the greatest by simply living your own life.",
+      "art_slug": "the-goat",
+      "how": "NEEDED: how this video is put together (for example: the talk, then the painting, then the lesson)."
+    },
+    {
+      "youtubeId": "u5fJEyOvlx0",
+      "title": "NEEDED: video title",
+      "about": "NEEDED: what this video is about.",
+      "art": "NEEDED: which artwork it ties to.",
+      "how": "NEEDED: how the video tells the story."
+    },
+    {
+      "youtubeId": "Yt1QPgxHLmQ",
+      "title": "NEEDED: video title",
+      "about": "NEEDED: what this video is about.",
+      "art": "NEEDED: which artwork it ties to.",
+      "how": "NEEDED: how the video tells the story."
+    },
+    {
+      "youtubeId": "",
+      "title": "The Trillion Dollar Elephant",
+      "about": "Zikki and Remy (RZMY) talk through The Trillion Dollar Elephant. Halfway through filming, Remy snapped a selfie of the two of them. Can you spot the moment?",
+      "art": "It ties to two paintings, The Trillion Dollar Elephant and Empowered. Are they about the same person? Watch and decide.",
+      "art_slug": "the-trillion-dollar-elephant",
+      "how": "NEEDED: how this video is put together.",
+      "_note": "NEEDED: the YouTube link for this video. Until it is added, this card links to the Iced Cacti channel."
+    }
+  ]
+}
