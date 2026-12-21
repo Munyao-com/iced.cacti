@@ -1,36 +1,144 @@
 {
-  "_how_to_add": "To add a video, copy one entry below, put the YouTube id (the part after watch?v=) in youtubeId, and write the three short lines. The newest video goes first. Lines marked NEEDED are waiting on Zikki.",
+  "_how_to_add": "Newest video first. To add one, copy an entry and paste the YouTube id (the part after watch?v=). If it ties to a painting, add art_slug and art_title from Undiscovered Artist. Lines marked NEEDED are waiting on Zikki.",
+  "_source": "Videos tab of youtube.com/@icedcacti, read Dec 21 2026 (21 videos). Shorts not included yet.",
   "videos": [
     {
-      "youtubeId": "NP9KpgtKK6c",
-      "title": "The G.O.A.T.",
-      "about": "Remy talks about what makes someone the greatest of all time. Even legends like Michael Jordan and LeBron James got there by staying true to their own path.",
-      "art": "It ties to the painting The G.O.A.T.: you become the greatest by simply living your own life.",
-      "art_slug": "the-goat",
-      "how": "NEEDED: how this video is put together (for example: the talk, then the painting, then the lesson)."
+      "youtubeId": "P_73YEoRcWA",
+      "title": "The SUPERMARKET",
+      "about": "NEEDED: one line on what this video is about."
     },
     {
-      "youtubeId": "u5fJEyOvlx0",
-      "title": "NEEDED: video title",
-      "about": "NEEDED: what this video is about.",
-      "art": "NEEDED: which artwork it ties to.",
-      "how": "NEEDED: how the video tells the story."
+      "youtubeId": "rkMVEHX4T5c",
+      "title": "The icy return",
+      "about": "NEEDED: one line on what this video is about."
+    },
+    {
+      "youtubeId": "BAU3mriz3fU",
+      "title": "Angry Smiley Face by RZMY",
+      "about": "NEEDED: one line on what this video is about."
+    },
+    {
+      "youtubeId": "NP9KpgtKK6c",
+      "title": "G.O.A.T. Like No Other",
+      "art_slug": "the-goat",
+      "art_title": "The G.O.A.T",
+      "about": "Remy talks about what makes someone the greatest of all time. Even legends like Michael Jordan and LeBron James got there by staying true to their own path.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "OO3TxSVylUM",
+      "title": "W.A.Y. To Start Your Day: Lessons We Learn Too Late",
+      "about": "NEEDED: one line on what this video is about."
+    },
+    {
+      "youtubeId": "5pKHnalODSA",
+      "title": "We're Back",
+      "about": "NEEDED: one line on what this video is about."
+    },
+    {
+      "youtubeId": "HLxKHb6K1oQ",
+      "title": "The Onion Painting That Made Everybody Smile!",
+      "art_slug": "r5o-onion",
+      "art_title": "r5o Onion",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "RTvifK1EqIY",
+      "title": "Iced Kingdom | We Are Iced Cacti",
+      "about": "NEEDED: one line on what this video is about."
+    },
+    {
+      "youtubeId": "gygfQ10DRog",
+      "title": "Makindu",
+      "art_slug": "makindu",
+      "art_title": "Makindu",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "rYYexLkZOy0",
+      "title": "5ound of 5ilence",
+      "art_slug": "sound-of-silence",
+      "art_title": "Sound of Silence",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "yYIe54NAs8A",
+      "title": "Yo! Simba?",
+      "about": "NEEDED: one line on what this video is about."
+    },
+    {
+      "youtubeId": "HgyQciKZraI",
+      "title": "Pugsy",
+      "art_slug": "pugsy",
+      "art_title": "Pugsy",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "CQnE5voZcbQ",
+      "title": "RZMY Marvel Pitch",
+      "about": "NEEDED: one line on what this video is about."
+    },
+    {
+      "youtubeId": "1pcDNedd5YY",
+      "title": "Trillion Dollar Elephant",
+      "art_slug": "the-trillion-dollar-elephant",
+      "art_title": "The Trillion Dollar Elephant",
+      "about": "Zikki and Remy talk through The Trillion Dollar Elephant. Halfway through filming, Remy snapped a selfie of the two of them. Can you spot the moment?",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "hEI359NVSyQ",
+      "title": "One Icy Message",
+      "about": "NEEDED: one line on what this video is about."
+    },
+    {
+      "youtubeId": "MQ1TbUwfvig",
+      "title": "The Story of Onion aka R.5.O",
+      "art_slug": "r5o-onion",
+      "art_title": "r5o Onion",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
     },
     {
       "youtubeId": "Yt1QPgxHLmQ",
-      "title": "NEEDED: video title",
-      "about": "NEEDED: what this video is about.",
-      "art": "NEEDED: which artwork it ties to.",
-      "how": "NEEDED: how the video tells the story."
+      "title": "Freedom",
+      "art_slug": "freedom",
+      "art_title": "Freedom",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
     },
     {
-      "youtubeId": "",
-      "title": "The Trillion Dollar Elephant",
-      "about": "Zikki and Remy (RZMY) talk through The Trillion Dollar Elephant. Halfway through filming, Remy snapped a selfie of the two of them. Can you spot the moment?",
-      "art": "It ties to two paintings, The Trillion Dollar Elephant and Empowered. Are they about the same person? Watch and decide.",
-      "art_slug": "the-trillion-dollar-elephant",
-      "how": "NEEDED: how this video is put together.",
-      "_note": "NEEDED: the YouTube link for this video. Until it is added, this card links to the Iced Cacti channel."
+      "youtubeId": "mNFLyN66HSU",
+      "title": "Element",
+      "art_slug": "element",
+      "art_title": "Element",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "N3elCxOFpBg",
+      "title": "Mambalicious",
+      "art_slug": "mambalicious",
+      "art_title": "Mambalicious",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "Knw4Jeb3Omw",
+      "title": "Empowered",
+      "art_slug": "empowered",
+      "art_title": "Empowered",
+      "about": "NEEDED: one line on what this video is about.",
+      "how": "NEEDED: one line on how the video tells the painting's story."
+    },
+    {
+      "youtubeId": "u5fJEyOvlx0",
+      "title": "Icy Intro",
+      "about": "NEEDED: one line on what this video is about."
     }
   ]
 }

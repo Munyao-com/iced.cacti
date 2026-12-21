@@ -75,3 +75,4 @@ h2 { font-size: clamp(26px, 3.4vw, 38px); font-weight: 800; }
 .foot p { margin: 0; }
 .foot__legal { font-size: 13px; opacity: .8; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.more-head { margin-top: 48px; }

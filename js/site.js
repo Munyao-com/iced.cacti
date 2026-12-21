@@ -19,22 +19,28 @@
 
   fetch("content/videos.json").then(function (r) { return r.json(); }).then(function (data) {
     var list = data.videos || [];
-    if (list.length) cue(list[0]);
-    var box = document.getElementById("episodes");
-    list.forEach(function (v) {
+    var art = list.filter(function (v) { return v.art_slug; });
+    var rest = list.filter(function (v) { return !v.art_slug; });
+    if (art.length) cue(art[0]); else if (list.length) cue(list[0]);
+    var card = function (v) {
       var el = document.createElement("article");
       el.className = "ep";
+      var painting = v.art_slug
+        ? '<dt>The painting</dt><dd><a href="https://undiscoveredartist.com/artwork/' + encodeURIComponent(v.art_slug) + '">' + esc(v.art_title) + "</a></dd>"
+        : "";
       el.innerHTML =
         '<button class="ep__thumb" type="button" style="background-image:url(\'' + thumb(v.youtubeId) + '\')" aria-label="Play ' + esc(v.title) + '"></button>' +
-        '<div class="ep__body"><h3>' + line(v.title) + "</h3><dl>" +
+        '<div class="ep__body"><h3>' + line(v.title) + "</h3><dl>" + painting +
         "<dt>What it is about</dt><dd>" + line(v.about) + "</dd>" +
-        "<dt>The art</dt><dd>" + line(v.art) + "</dd>" +
-        "<dt>How the story is told</dt><dd>" + line(v.how) + "</dd>" +
-        (v._note ? '<dd><span class="needed">' + esc(v._note) + "</span></dd>" : "") +
+        (v.how ? "<dt>How the story is told</dt><dd>" + line(v.how) + "</dd>" : "") +
         "</dl></div>";
       el.querySelector("button").addEventListener("click", function () { play(v); });
-      box.appendChild(el);
-    });
+      return el;
+    };
+    var box = document.getElementById("episodes");
+    art.forEach(function (v) { box.appendChild(card(v)); });
+    var more = document.getElementById("episodes-more");
+    rest.forEach(function (v) { more.appendChild(card(v)); });
   });
 
   fetch("content/gallery.json").then(function (r) { return r.json(); }).then(function (data) {
