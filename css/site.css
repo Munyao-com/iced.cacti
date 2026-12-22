@@ -76,3 +76,10 @@ h2 { font-size: clamp(26px, 3.4vw, 38px); font-weight: 800; }
 .foot__legal { font-size: 13px; opacity: .8; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .more-head { margin-top: 48px; }
+.player__btn img:not([src]) { visibility: hidden; }
+.player { background: var(--slate-deep); }
+.form__note { margin: 0; font-size: 14px; }
+.foot__legal button { color: var(--white); }
+.policy { max-width: 760px; padding-block: 48px 72px; }
+.policy h1 { font-size: clamp(30px, 4vw, 42px); }
+.policy h2 { font-size: 22px; margin: 32px 0 8px; }

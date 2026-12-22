@@ -8,3 +8,9 @@ The Iced Cacti site: plain HTML, CSS and a small script. No build step.
 - `family/` is the shared Munyao family bar.
 
 This is a test build. It is not connected to icedcacti.com, and there is no CNAME file on purpose.
+
+## Privacy
+
+- Nothing from YouTube loads before the visitor says yes. `privacy/consent.js` does that: use `data-yt-src` or `data-yt-bg` for YouTube pictures, and `MunyaoPrivacy.play()` for players.
+- `privacy/index.html` is the policy. Lines marked NEEDED must be filled in before the site goes live.
+- `fonts/` holds Montserrat, so pages do not contact Google.
