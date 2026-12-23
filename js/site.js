@@ -29,7 +29,7 @@
       var el = document.createElement("article");
       el.className = "ep";
       var painting = v.art_slug
-        ? '<dt>The painting</dt><dd><a href="https://undiscoveredartist.com/artwork/' + encodeURIComponent(v.art_slug) + '">' + esc(v.art_title) + "</a></dd>"
+        ? '<dt>The painting</dt><dd><a href="https://undiscovartist.com/artwork/' + encodeURIComponent(v.art_slug) + '">' + esc(v.art_title) + "</a></dd>"
         : "";
       el.innerHTML =
         '<button class="ep__thumb" type="button" data-yt-bg="' + thumb(v) + '" data-yt-fallback="' + own(v) + '" aria-label="Play ' + esc(v.title) + '"></button>' +
