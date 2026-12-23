@@ -2,7 +2,9 @@
 (function () {
   var CHANNEL = "https://www.youtube.com/@icedcacti";
   var esc = function (s) { return String(s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var line = function (s) { return /^NEEDED/.test(s || "") ? '<span class="needed">' + esc(s) + "</span>" : esc(s); };
+  // Lines still marked NEEDED are notes for Zikki to fill in; the live site leaves them out.
+  var line = function (s) { return /^NEEDED/.test(s || "") ? "" : esc(s); };
+  var field = function (label, s) { var t = line(s); return t ? "<dt>" + label + "</dt><dd>" + t + "</dd>" : ""; };
   // YouTube's picture shows only after a yes (privacy/consent.js). Until then the card shows
   // the painting the video is about, from this site, or a plain background.
   var thumb = function (v) { return v.youtubeId ? "https://i.ytimg.com/vi/" + v.youtubeId + "/hqdefault.jpg" : ""; };
@@ -34,8 +36,8 @@
       el.innerHTML =
         '<button class="ep__thumb" type="button" data-yt-bg="' + thumb(v) + '" data-yt-fallback="' + own(v) + '" aria-label="Play ' + esc(v.title) + '"></button>' +
         '<div class="ep__body"><h3>' + line(v.title) + "</h3><dl>" + painting +
-        "<dt>What it is about</dt><dd>" + line(v.about) + "</dd>" +
-        (v.how ? "<dt>How the story is told</dt><dd>" + line(v.how) + "</dd>" : "") +
+        field("What it is about", v.about) +
+        field("How the story is told", v.how) +
         "</dl></div>";
       el.querySelector("button").addEventListener("click", function () { play(v); });
       return el;
